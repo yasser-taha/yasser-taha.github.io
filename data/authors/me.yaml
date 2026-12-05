@@ -11,9 +11,9 @@ name:
 postnominals: []
 status:
   icon: "🧬"
-role: Machine Learning PhD Researcher
+role: PhD Researcher, Machine Learning for Diagnostics
 bio: |
-    Seven years of R&D, four production deployments — ground detection and depth estimation algorithms in autonomous vehicles, a pharmaceutical recommender system, and small RNA biomarkers for lung cancer diagnostics — and now building viral infection diagnostics at the Robert Koch Institute. The common thread: clean ground truth is rarely available in biology, and building methods that are robust to that constraint is where my research keeps returning. That work is published across computational biology and computer vision, including NeurIPS 2026 and CVPR 2026 Highlight (top 3.5%).
+    I work on machine learning for diagnostics. At the Robert Koch Institute and Charité, I develop methods that detect virus-infected cell cultures from microscopy, from influenza subtyping to highly pathogenic viruses that produce no visible cytopathic effect. Before that, I spent three years at HB-DX developing small RNA biomarkers for early lung cancer detection from blood. Both settings share the same difficulty: labels are noisy, classes are ambiguous, and classes are related to each other. My methods work addresses this directly, with Drainage (CVPR 2026 Highlight, top 3.5%) and Conveyance (NeurIPS 2026). I trained as a mechatronics engineer and spent seven years in industry R&D, where four of my systems went into production in autonomous driving, pharmacy recommendation and molecular diagnostics.
 affiliations:
   - name: Robert Koch Institute
     url: https://www.rki.de/
@@ -116,7 +116,7 @@ experience:
       monocular image sequences.
 
       *Methods: Computer Vision, Flow Nets, Convolutional Autoencoders.*
-  - role: Algorithm Engineer — Autonomous Vehicles
+  - role: Algorithm Engineer, Autonomous Vehicles
     org: Valeo
     start: 2016-07-01
     end: 2017-08-01
@@ -165,18 +165,18 @@ languages:
     label: Native
 
 awards:
-  - title: Highlight Paper — CVPR 2026
+  - title: Highlight Paper, CVPR 2026
     awarder: IEEE/CVF Conference on Computer Vision and Pattern Recognition
     date: "2026-06-01"
     summary: |
       "Drainage: A Unifying Framework for Addressing Class Uncertainty"
       selected as a Highlight paper at CVPR 2026 (~top 3.5% of submissions).
     icon: hero/trophy
-  - title: Full Scholarship — MSc Data Science
+  - title: Full Scholarship, MSc Data Science
     awarder: Johannes Kepler University Linz
     date: "2017-09-01"
     summary: Full scholarship for the MSc Data Science programme.
-  - title: Full Scholarship — PgDip Embedded Systems
+  - title: Full Scholarship, PgDip Embedded Systems
     awarder: Information Technology Institute (funded by Valeo & IBM)
     date: "2015-10-01"
     summary: Fully funded postgraduate diploma in Embedded Systems.
