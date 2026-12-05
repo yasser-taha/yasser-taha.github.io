@@ -51,8 +51,9 @@ abstract: >
 summary: >
   We propose Drainage, a unified framework that adds a "drainage node" to the
   network output to handle noisy labels, class ambiguity, and out-of-distribution
-  samples — achieving up to 9% accuracy gains over existing approaches on
-  CIFAR-10/100 with instance-dependent noise. Highlighted at CVPR 2026.
+  samples, with up to 10 percentage points higher accuracy than the best
+  baseline under heavy label noise (CIFAR-100, 45% asymmetric noise).
+  Highlight paper at CVPR 2026.
 
 tags:
   - Robust Losses
@@ -72,14 +73,26 @@ links:
   - type: code
     url: "https://github.com/ZKI-PH-ImageAnalysis/Drainage"
   - type: video
-    url: "https://youtu.be/U8jF3Og9gwc?si=P_QGwmE_UDG0tVk1"
+    url: "https://youtu.be/U8jF3Og9gwc"
   - name: "Poster"
-    url: "CVPR2026_Poster.pptx"
+    url: "CVPR2026_Poster.pdf"
+    icon: hero/presentation-chart-bar
 ---
 
 ## In short
 
 A standard classifier has to place every sample in one of the known classes, including samples that are mislabelled, ambiguous or come from outside the training distribution. Drainage adds one extra output, the drainage node, which gives these samples somewhere else to go. The network is still trained end to end with a single differentiable loss, and the architecture is otherwise unchanged.
+
+## Video
+
+{{< youtube U8jF3Og9gwc >}}
+
+## Poster
+
+<figure>
+  <a href="CVPR2026_Poster.pdf"><img src="poster.jpg" alt="Drainage poster, CVPR 2026"></a>
+  <figcaption>CVPR 2026 poster (Highlight). Click for the full-resolution PDF.</figcaption>
+</figure>
 
 ## The problem
 
