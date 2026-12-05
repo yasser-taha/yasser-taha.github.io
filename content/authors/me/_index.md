@@ -93,7 +93,7 @@ work:
     date_start: 2019-10-01
     date_end: 2020-09-01
     summary: |2-
-      Exploited cross-selling relations between pharmaceutical products and product ingredients to provide better recommendations. Devised a novel approach to re-rank edge weights in the cross-selling graph to overcome popularity bias in retail. Project is in production at Pharmatechnic.
+      Exploited cross-selling relations between pharmaceutical products and product ingredients to provide better recommendations. Devised a novel approach to re-rank edge weights in the cross-selling graph to overcome popularity bias in retail. Project is in production at Pharmatechnik.
 
       *Methods: Bayesian Statistics, GNNs, Autoencoders, Contrastive Learning, Recommender Systems*
   - position: Research Assistant
@@ -103,7 +103,7 @@ work:
     date_start: 2018-08-01
     date_end: 2019-09-01
     summary: |2-
-      Supervised by Professor Sepp Hochreiter. Researched and implemented state-of-the-art unsupervised depth estimation from monocular image sequences. Added two novel losses improving evaluation on the KITTI dataset.
+      Supervised by Dr. Bernhard Nessler and Prof. Sepp Hochreiter. Researched and implemented state-of-the-art unsupervised depth estimation from monocular image sequences. Added two novel losses improving evaluation on the KITTI dataset.
 
       *Methods: Computer Vision, Flow Nets, Unsupervised Learning, Convolutional Autoencoders*
   - position: Algorithm Engineer — Autonomous Vehicles

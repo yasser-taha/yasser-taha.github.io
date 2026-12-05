@@ -32,13 +32,13 @@ abstract: >
   cross-selling recommendations that exploits the structural relations between
   products and their ingredients. By devising a novel method to re-rank edge weights
   in the cross-selling graph, we overcome popularity bias in retail recommendations.
-  The system is deployed in production at Pharmatechnic, demonstrating real-world
+  The system is deployed in production at Pharmatechnik, demonstrating real-world
   impact at scale.
 
 summary: >
   A GCN-based pharmaceutical recommender system that exploits cross-selling
   product relations and overcomes popularity bias, deployed in production at
-  Pharmatechnic.
+  Pharmatechnik.
 
 tags:
   - Bayesian Statistics
