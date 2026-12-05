@@ -41,10 +41,10 @@ abstract: >
   thereby offering a unified solution for structured class spaces.
 
 summary: >
-  Conveyance is a new loss function and classification framework for structured
-  class spaces that encodes graph-like class relations without manual tuning,
-  achieving state-of-the-art results across hierarchical classification, ordinal
-  regression, and multiple instance learning. Accepted at NeurIPS 2026.
+  Accepted at NeurIPS 2026 (main conference). Conveyance is a loss function and
+  classification framework for structured class spaces: a binary matrix of
+  plausible classes replaces specialised methods for annotation bias, ordinal
+  targets and taxonomies, at the cost of cross-entropy.
 
 tags:
   - Structured Class Spaces
@@ -59,5 +59,8 @@ links:
     icon: academicons/arxiv
   - type: code
     url: "https://github.com/ZKI-PH-ImageAnalysis/Conveyance"
+  - name: "Poster"
+    url: "NeurIPS2026_Poster.pdf"
+    icon: hero/presentation-chart-bar
 ---
 > *I am currently working on a blog post with more details about this project — check back soon.*

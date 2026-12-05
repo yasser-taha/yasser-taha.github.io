@@ -41,7 +41,7 @@ abstract: >
   being over-illuminated stationary surfaces shared across all methods.
 
   *Presented internally at the Institute for Machine Learning, JKU Linz, under the
-  supervision of Dr. Bernhard Nesslar and Prof. Sepp Hochreiter.*
+  supervision of Dr. Bernhard Nessler and Prof. Sepp Hochreiter.*
 
 links:
   - name: "Presentation"

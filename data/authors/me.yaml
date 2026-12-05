@@ -104,7 +104,7 @@ experience:
     end: 2020-09-01
     summary: |
       Pharmaceutical cross-selling recommender system deployed in production at
-      Pharmatechnic.
+      Pharmatechnik.
 
       *Methods: Bayesian Statistics, GNNs, Autoencoders, Contrastive Learning.*
   - role: Research Assistant
