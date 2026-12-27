@@ -13,7 +13,7 @@ status:
   icon: "🧬"
 role: PhD Researcher, Machine Learning for Diagnostics
 bio: |
-    I work on machine learning for diagnostics. At the Robert Koch Institute and Charité, I develop methods that detect virus-infected cell cultures from microscopy, from influenza subtyping to highly pathogenic viruses that produce no visible cytopathic effect. Before that, I spent three years at HB-DX developing small RNA biomarkers for early lung cancer detection from blood. Both settings share the same difficulty: labels are noisy, classes are ambiguous, and classes are related to each other. My methods work addresses this directly, with Drainage (CVPR 2026 Highlight, top 3.5%) and Conveyance (NeurIPS 2026). I trained as a mechatronics engineer and spent seven years in industry R&D, where four of my systems went into production in autonomous driving, pharmacy recommendation and molecular diagnostics.
+    PhD researcher at the Robert Koch Institute and Charité, working on machine learning for diagnostics. My research addresses what makes biomedical labels hard to learn from: annotations are noisy, classes are ambiguous, and classes are related. This work led to Drainage (CVPR 2026 Highlight, top 3.5%) and Conveyance (NeurIPS 2026), which now drive the detection of virus-infected cell cultures from microscopy, from influenza subtyping to highly pathogenic viruses with no visible cytopathic effect. Previously: seven years of industry R&D across lung cancer diagnostics from small RNA, pharmacy recommender systems and autonomous driving, with four systems in production.
 affiliations:
   - name: Robert Koch Institute
     url: https://www.rki.de/
